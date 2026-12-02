@@ -46,8 +46,7 @@ Gen_AI-TDs/
 │       ├── TP3_1_DDPM_Sampling.ipynb
 │       ├── TP3_2_DDPM_Training.ipynb
 │       └── TP3_3_Conditional_Diffusion.ipynb
-├── src/gen_ai_tds/         
-├── videos/                         # Generated animations / training progression videos
+├── videos/                         # Generated animations
 ├── pyproject.toml                  # Project dependencies and configuration
 └── uv.lock                         # Reproducible dependency lockfile
 ```
